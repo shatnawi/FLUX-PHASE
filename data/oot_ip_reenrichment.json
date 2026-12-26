@@ -1,0 +1,1630 @@
+{
+"queried_utc": "2026-11-30T18:24:20Z",
+"endpoint": "http://ip-api.com/batch",
+"results": {
+"103.224.212.142": {
+"asn": 133618,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": false
+},
+"104.18.0.79": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"104.18.1.79": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"104.21.19.69": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"104.21.3.181": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"104.21.35.127": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"104.21.38.233": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"104.21.4.50": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"104.21.41.205": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"104.21.47.63": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"104.21.67.76": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"104.21.83.219": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"104.247.77.47": {
+"asn": 54641,
+"country": "US",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"104.26.4.125": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"104.26.5.125": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"104.83.136.36": {
+"asn": 6762,
+"country": "IT",
+"tz_hours": 1.0,
+"is_hosting": true
+},
+"108.181.214.214": {
+"asn": 40676,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"109.235.74.225": {
+"asn": 25151,
+"country": "NL",
+"tz_hours": 1.0,
+"is_hosting": true
+},
+"13.226.238.101": {
+"asn": 16509,
+"country": "US",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"13.226.238.115": {
+"asn": 16509,
+"country": "US",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"13.226.238.33": {
+"asn": 16509,
+"country": "US",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"13.226.238.86": {
+"asn": 16509,
+"country": "US",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"139.162.24.106": {
+"asn": 63949,
+"country": "SG",
+"tz_hours": 8.0,
+"is_hosting": true
+},
+"139.162.57.22": {
+"asn": 63949,
+"country": "SG",
+"tz_hours": 8.0,
+"is_hosting": true
+},
+"139.162.58.169": {
+"asn": 63949,
+"country": "SG",
+"tz_hours": 8.0,
+"is_hosting": true
+},
+"139.162.61.124": {
+"asn": 63949,
+"country": "SG",
+"tz_hours": 8.0,
+"is_hosting": true
+},
+"142.250.181.193": {
+"asn": 15169,
+"country": "US",
+"tz_hours": -8.0,
+"is_hosting": true
+},
+"142.251.209.161": {
+"asn": 15169,
+"country": "US",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"142.251.209.65": {
+"asn": 15169,
+"country": "US",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"147.45.175.14": {
+"asn": 9123,
+"country": "RU",
+"tz_hours": 3.0,
+"is_hosting": true
+},
+"154.210.55.240": {
+"asn": 9294,
+"country": "HK",
+"tz_hours": 8.0,
+"is_hosting": true
+},
+"159.69.191.75": {
+"asn": 24940,
+"country": "DE",
+"tz_hours": 1.0,
+"is_hosting": true
+},
+"162.159.134.42": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"167.235.75.232": {
+"asn": 24940,
+"country": "DE",
+"tz_hours": 1.0,
+"is_hosting": true
+},
+"172.104.180.113": {
+"asn": 63949,
+"country": "SG",
+"tz_hours": 8.0,
+"is_hosting": true
+},
+"172.104.188.11": {
+"asn": 63949,
+"country": "SG",
+"tz_hours": 8.0,
+"is_hosting": true
+},
+"172.104.188.249": {
+"asn": 63949,
+"country": "SG",
+"tz_hours": 8.0,
+"is_hosting": true
+},
+"172.104.188.75": {
+"asn": 63949,
+"country": "SG",
+"tz_hours": 8.0,
+"is_hosting": true
+},
+"172.104.58.135": {
+"asn": 63949,
+"country": "SG",
+"tz_hours": 8.0,
+"is_hosting": true
+},
+"172.105.116.49": {
+"asn": 63949,
+"country": "SG",
+"tz_hours": 8.0,
+"is_hosting": true
+},
+"172.105.116.53": {
+"asn": 63949,
+"country": "SG",
+"tz_hours": 8.0,
+"is_hosting": true
+},
+"172.67.131.1": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"172.67.131.172": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"172.67.140.197": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"172.67.145.60": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"172.67.182.51": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"172.67.185.153": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"172.67.193.147": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"172.67.218.109": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"172.67.68.238": {
+"asn": 13335,
+"country": "CA",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"185.150.189.123": {
+"asn": 23470,
+"country": "US",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"185.150.189.124": {
+"asn": 23470,
+"country": "US",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"185.150.189.166": {
+"asn": 23470,
+"country": "US",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"185.150.189.29": {
+"asn": 23470,
+"country": "US",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"185.208.158.115": {
+"asn": 0,
+"country": "UZ",
+"tz_hours": 5.0,
+"is_hosting": true
+},
+"188.240.2.225": {
+"asn": 44043,
+"country": "RO",
+"tz_hours": 2.0,
+"is_hosting": true
+},
+"191.124.33.201": {
+"asn": 400619,
+"country": "HK",
+"tz_hours": 8.0,
+"is_hosting": true
+},
+"193.106.249.142": {
+"asn": 63023,
+"country": "DE",
+"tz_hours": 1.0,
+"is_hosting": true
+},
+"193.150.70.74": {
+"asn": 59504,
+"country": "RU",
+"tz_hours": 3.0,
+"is_hosting": true
+},
+"194.67.193.77": {
+"asn": 211072,
+"country": "CY",
+"tz_hours": 2.0,
+"is_hosting": true
+},
+"198.105.199.210": {
+"asn": 0,
+"country": "US",
+"tz_hours": -8.0,
+"is_hosting": false
+},
+"199.250.194.83": {
+"asn": 54641,
+"country": "US",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"199.250.216.7": {
+"asn": 54641,
+"country": "US",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"2.57.222.39": {
+"asn": 207568,
+"country": "EE",
+"tz_hours": 2.0,
+"is_hosting": false
+},
+"201.5.230.36": {
+"asn": 134175,
+"country": "HK",
+"tz_hours": 8.0,
+"is_hosting": false
+},
+"208.98.40.221": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.40.223": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.40.224": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.40.225": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.40.226": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.40.227": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.40.229": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.40.33": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.40.34": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.40.35": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.40.36": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.40.38": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.40.39": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.40.40": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.43.100": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.43.32": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.43.33": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.43.34": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.43.35": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.43.36": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.43.37": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.43.38": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.43.39": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.43.40": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.43.91": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.43.92": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.43.94": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.43.95": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"208.98.43.99": {
+"asn": 46844,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": true
+},
+"209.227.225.77": {
+"asn": 31034,
+"country": "IT",
+"tz_hours": 1.0,
+"is_hosting": false
+},
+"209.227.225.79": {
+"asn": 31034,
+"country": "IT",
+"tz_hours": 1.0,
+"is_hosting": false
+},
+"209.42.196.88": {
+"asn": 63410,
+"country": "NL",
+"tz_hours": 1.0,
+"is_hosting": false
+},
+"212.92.105.21": {
+"asn": 43350,
+"country": "NL",
+"tz_hours": 1.0,
+"is_hosting": true
+},
+"212.92.105.22": {
+"asn": 43350,
+"country": "NL",
+"tz_hours": 1.0,
+"is_hosting": true
+},
+"212.92.105.23": {
+"asn": 43350,
+"country": "NL",
+"tz_hours": 1.0,
+"is_hosting": true
+},
+"212.92.105.24": {
+"asn": 43350,
+"country": "NL",
+"tz_hours": 1.0,
+"is_hosting": true
+},
+"212.92.105.25": {
+"asn": 43350,
+"country": "NL",
+"tz_hours": 1.0,
+"is_hosting": true
+},
+"212.92.105.26": {
+"asn": 43350,
+"country": "NL",
+"tz_hours": 1.0,
+"is_hosting": true
+},
+"212.92.105.27": {
+"asn": 43350,
+"country": "NL",
+"tz_hours": 1.0,
+"is_hosting": true
+},
+"23.185.0.2": {
+"asn": 54113,
+"country": "US",
+"tz_hours": -8.0,
+"is_hosting": true
+},
+"23.201.84.54": {
+"asn": 6762,
+"country": "IT",
+"tz_hours": 1.0,
+"is_hosting": true
+},
+"23.235.205.211": {
+"asn": 54641,
+"country": "US",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"3.5.164.181": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.164.195": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.164.218": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.164.237": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.164.251": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.164.95": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.106": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.107": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.11": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.118": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.120": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.121": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.132": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.135": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.14": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.141": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.153": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.184": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.189": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.200": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.21": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.219": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.225": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.232": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.237": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.24": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.240": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.34": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.39": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.4": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.55": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.61": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.62": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.70": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.165.94": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.166.140": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.166.184": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.166.233": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.166.246": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.166.25": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.166.34": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.166.46": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.166.99": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.0": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.12": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.121": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.146": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.155": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.158": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.160": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.165": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.185": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.194": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.197": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.20": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.214": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.231": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.234": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.237": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.244": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.247": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.251": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.254": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.32": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.35": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.51": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.57": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.63": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.73": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.85": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.89": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.167.92": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.168.120": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.168.14": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.168.212": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.168.234": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.168.251": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.168.54": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.119": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.128": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.144": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.146": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.147": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.175": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.177": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.184": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.190": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.20": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.204": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.206": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.217": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.226": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.230": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.234": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.236": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.240": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.243": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.251": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.42": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.48": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.55": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.59": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.6": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.61": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.77": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.78": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.89": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.91": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"3.5.169.92": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"35.164.46.163": {
+"asn": 16509,
+"country": "US",
+"tz_hours": -8.0,
+"is_hosting": true
+},
+"38.39.28.26": {
+"asn": 62468,
+"country": "HK",
+"tz_hours": 8.0,
+"is_hosting": true
+},
+"45.144.149.68": {
+"asn": 39572,
+"country": "NL",
+"tz_hours": 1.0,
+"is_hosting": true
+},
+"45.56.104.171": {
+"asn": 63949,
+"country": "US",
+"tz_hours": -5.0,
+"is_hosting": true
+},
+"45.67.230.164": {
+"asn": 33993,
+"country": "RU",
+"tz_hours": 3.0,
+"is_hosting": true
+},
+"52.13.78.248": {
+"asn": 16509,
+"country": "US",
+"tz_hours": -8.0,
+"is_hosting": true
+},
+"52.85.118.102": {
+"asn": 16509,
+"country": "FR",
+"tz_hours": 1.0,
+"is_hosting": true
+},
+"52.85.118.14": {
+"asn": 16509,
+"country": "FR",
+"tz_hours": 1.0,
+"is_hosting": true
+},
+"52.85.118.54": {
+"asn": 16509,
+"country": "FR",
+"tz_hours": 1.0,
+"is_hosting": true
+},
+"52.95.128.153": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.128.161": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.129.111": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.129.163": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.129.191": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.129.195": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.129.207": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.129.79": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.129.83": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.129.9": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.130.119": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.130.135": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.130.139": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.130.143": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.130.155": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.130.27": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.130.39": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.130.75": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.130.79": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.130.87": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.131.107": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.131.119": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.131.151": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.131.187": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.131.55": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.131.59": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.131.91": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.131.99": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.132.157": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.132.177": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.132.89": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.132.97": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.133.3": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.134.137": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"52.95.134.245": {
+"asn": 16509,
+"country": "AU",
+"tz_hours": 11.0,
+"is_hosting": true
+},
+"54.200.5.209": {
+"asn": 16509,
+"country": "US",
+"tz_hours": -8.0,
+"is_hosting": true
+},
+"59.148.217.30": {
+"asn": 9269,
+"country": "HK",
+"tz_hours": 8.0,
+"is_hosting": false
+},
+"62.109.18.140": {
+"asn": 29182,
+"country": "RU",
+"tz_hours": 3.0,
+"is_hosting": true
+},
+"62.238.46.181": {
+"asn": 24940,
+"country": "FI",
+"tz_hours": 2.0,
+"is_hosting": true
+},
+"77.91.112.121": {
+"asn": 50867,
+"country": "RU",
+"tz_hours": 3.0,
+"is_hosting": true
+},
+"87.118.140.114": {
+"asn": 31083,
+"country": "BG",
+"tz_hours": 2.0,
+"is_hosting": true
+},
+"87.197.16.42": {
+"asn": 6855,
+"country": "SK",
+"tz_hours": 1.0,
+"is_hosting": false
+},
+"92.205.14.172": {
+"asn": 21499,
+"country": "FR",
+"tz_hours": 1.0,
+"is_hosting": true
+},
+"94.23.144.189": {
+"asn": 16276,
+"country": "FR",
+"tz_hours": 1.0,
+"is_hosting": true
+},
+"95.110.137.79": {
+"asn": 31034,
+"country": "IT",
+"tz_hours": 1.0,
+"is_hosting": true
+}
+},
+"failed": {
+"0.0.0.0": "reserved range",
+"127.0.0.1": "reserved range"
+}
+}

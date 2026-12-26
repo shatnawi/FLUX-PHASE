@@ -1,0 +1,45 @@
+{
+"queried_utc": "2026-12-05T21:01:56Z",
+"endpoint": "http://ip-api.com/batch",
+"results": {
+"103.85.145.176": {
+"asn": 0,
+"country": "CN",
+"tz_hours": 8.0,
+"is_hosting": false
+},
+"103.85.145.197": {
+"asn": 0,
+"country": "CN",
+"tz_hours": 8.0,
+"is_hosting": false
+},
+"103.85.145.199": {
+"asn": 0,
+"country": "CN",
+"tz_hours": 8.0,
+"is_hosting": false
+},
+"103.85.145.201": {
+"asn": 0,
+"country": "CN",
+"tz_hours": 8.0,
+"is_hosting": false
+},
+"198.89.132.158": {
+"asn": 0,
+"country": "US",
+"tz_hours": -6.0,
+"is_hosting": false
+}
+},
+"failed": {
+"0.0.0.0": "reserved range",
+"10.0.0.1": "private range",
+"10.6.139.115": "private range",
+"127.0.0.1": "reserved range",
+"127.0.0.2": "reserved range",
+"172.20.0.1": "private range",
+"241.188.206.144": "reserved range"
+}
+}

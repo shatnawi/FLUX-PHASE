@@ -1,0 +1,100 @@
+# Pre-registered analysis plan: matched collection and drift repeat
+
+Written 2026-12-03, before either collection started. Changes after this date are added as dated amendments below the
+plan, never by editing it.
+
+## Common processing
+
+- **Feature tables** are rebuilt from the checkpoints with `build_horizon_features.py`, using `--repair-enrichment`
+  with the collection's re-enrichment file, `--exact-eig`, `--round-entropy` and `--round-features 9`.
+- **Feature sets**, all HistGradientBoosting (random_state 42):
+  - Baseline-9;
+  - FLUX-PHASE (19);
+  - FLUX-PHASE with the two certificate features (21);
+  - PASSVM-style (6);
+  - Holz-inspired (3).
+- **Grouping** is by apex, the last two labels, or three when the second-level label is a common public suffix
+  label such as `co.uk`.
+- **Tests** are Nadeau-Bengio corrected t-tests on fold ROC-AUC; ROC-AUC is the primary metric.
+- **Leak check** before any model is fitted:
+  - scan every feature for floating-point residue, that is, values within 1e-12 of a rounded value but not equal
+    to it;
+  - train a classifier, without labels, to tell the new collection from the earlier ones, and report its ROC-AUC
+    with the features that drive it.
+
+## Matched collection
+
+### Exclusions
+- Pairs deleted after the VirusTotal screen (both members).
+- Domains whose apex occurs in the first two collections.
+- Domains that never resolve during the 48 hours. Their partner stays in.
+
+### Analyses
+- **M-1.** Apex-grouped 5-fold cross-validation within the matched collection at 48 hours. FLUX-PHASE (19) against
+  PASSVM-style (6) is the single primary test.
+- **M-2.** Provider-held-out cross-validation within the matched collection. Folds group domains by dominant origin
+  ASN, so no network appears in both training and test data. Networks with fewer than 10 domains share one "other"
+  group. Five folds, balanced by domain count. Same contrast as M-1.
+- **M-3.** M-1 after 1, 2, 3, 6, 12, 24 and 48 hours, cohorts fixed at 48 hours. Each horizon is tested against 48
+  hours with Holm adjustment over the shorter horizons.
+- **M-4.** Descriptive: within-collection ROC-AUC of every feature set; how often the matched malicious domains
+  rotate; zero-shot transfer from the first two collections (with 95% apex-bootstrap intervals).
+
+### Predictions
+- **PM1.** FLUX-PHASE has a higher ROC-AUC than PASSVM-style in M-1, corrected p < 0.05.
+- **PM2.** The FLUX-PHASE advantage in M-2 is positive, and FLUX-PHASE wins in at least 4 of the 5 folds.
+- **PM3.** No horizon from 6 hours on differs significantly from 48 hours for FLUX-PHASE (M-3).
+- **PM4.** Matching lowers every feature set's within-collection ROC-AUC compared with the second collection (M-4,
+  descriptive). PASSVM-style is expected to lose the most, because its TTL and network features are what the
+  matching neutralises.
+
+## Drift repeat (second-collection seeds, about four weeks later)
+
+### Exclusions
+As in the second collection: the 90 pivot domains, and the 51 VirusTotal-flagged benign controls from the original
+screen.
+
+### Analyses
+- **D-1.** For each class, the share of domains that resolved in the second collection but return no address in any
+  round of the repeat, with a two-proportion test.
+- **D-2.** Temporal hold-out with apex hold-out. For each fold of the second collection's apex-grouped 5-fold split,
+  the model is trained on the training apexes' November features and scored on the test apexes' December features.
+  The result is compared with the same model scored on the test apexes' November features.
+- **D-3.** The same as D-2 for every feature set. The drop in ROC-AUC (December minus November) is compared between
+  FLUX-PHASE and PASSVM-style with a paired bootstrap over test apexes.
+
+### Predictions
+- **PD1.** Malicious domains stop resolving more often than benign ones (D-1, p < 0.05).
+- **PD2.** FLUX-PHASE loses less than 0.03 ROC-AUC from November to December (D-2).
+- **PD3.** FLUX-PHASE loses no more ROC-AUC than PASSVM-style (D-3: the 95% interval of the difference in drops
+  includes or lies above zero).
+
+## Amendments
+(none yet)
+
+### Amendment 1 (2026-12-03, before the matched collection started)
+- Malicious seeds: 950 domains from stamparm/blackbook and a shuffled sample of Phishing.Database ACTIVE, excluding apexes of the first two collections, kept only if they returned an A record when checked by make_live_mal.py at 2026-12-03 18:10 UTC. A first list of 1,200 domains, of which only 24 resolved, was discarded before any collection.
+- The VirusTotal screen of the benign controls runs during the collection; flagged pairs are deleted at analysis time, as the exclusion rule states. The collection started at 2026-12-03 21:47 UTC.
+- Secondary analysis (not a test of PM1): M-1 repeated on pairs at match levels 1-3 (same origin network), if at least 100 such pairs remain after exclusions.
+
+### Amendment 2 (2026-12-04 19:59 UTC, before any VirusTotal lookup)
+- The VirusTotal screen of the benign controls (collection kit, step 4) runs after the collection started instead
+  of before it. The rule is unchanged: a control is flagged at 1 or more malicious or 2 or more suspicious engine
+  verdicts, and every flagged control's pair is deleted (both members).
+- The full VirusTotal domain report is stored for every collected name of both classes (vt_raw_*.jsonl). The query
+  order is fixed by make_vt_queue.py: pairs in random order (seed 7), the two members of a pair queried next to
+  each other. Whole pairs are split alternately between two co-authors, each using their own public-API key
+  within its own limits (at most 480 lookups in any 24 hours, under 4 a minute).
+- Exploratory features, outside M-1 and PM1-PM4: (a) whether the domain's JARM equals the most common JARM among all
+  collected domains on the same origin ASN, computed without labels; (b) the share of the 48-hour address set present
+  in VirusTotal's last DNS snapshot, used only when that snapshot is dated before the collection start
+  (2026-12-03 21:53 UTC); (c) domain age from creation_date; (d) certificate age at first observation.
+- Verdict, reputation, vote, category, tag, popularity and analysis-date fields are never used as features. The
+  missing rate of every VirusTotal field used is reported per class.
+
+### Amendment 3 (2026-12-05 23:38 UTC, written after the analysis; records two facts set before it ran)
+- Both halves of the VirusTotal lookups ran from the same machine, started 4 December at 20:02 and 20:08 UTC,
+  each half with its owner's own public-API key.
+- 18 domains (16 malicious, 2 benign) answered only with reserved or private addresses in every round. No exclusion
+  rule for them was fixed before the data; they stayed in every pre-registered analysis, and results without them
+  were labelled exploratory before the analysis ran (decision recorded 2026-12-05 21:18 UTC; analysis run about 22:55 UTC).
